@@ -15,11 +15,10 @@ The Uno and Mega entry is just for advanced users who want to use the HID-APIs o
 ![USB-Core Selection Picture](pictures/usb-core.png)
 
 #### 3. Try the Basic HID examples for each HID device.
-
-![example Picture](pictures/example.png)
-
 You may want to start with the HelloWorld and HID_Basic examples. They are pretty much self explaining.
 Ensure that always the correct HID-Core is selected.
+
+![example Picture](pictures/example.png)
 
 #### 4. Deactivate USB-Core to save flash and ram (optional)
 If you don't want to use the USB-Core you can also choose under *Tools/USB Core* "No USB functions" to get rid of the USB stuff and save the ram + flah for other stuff.
