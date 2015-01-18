@@ -16,7 +16,7 @@ Ensure that under 'File->Preferences' the correct sketchbook folder is selected.
 
 **Your sketchbook folder should look like this:**
 
-![Installation Picture](wiki/pictures/installation.png)
+![Installation Picture](pictures/installation.png)
 
 ##### 4. Add the keyword.txt for highlights (optional)
 If you like to, you can add the keywords.txt to your Arduino IDE so that words like 'Gamepad' are highlighted.
