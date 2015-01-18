@@ -1,3 +1,5 @@
+* [Home](https://github.com/NicoHood/HID/wiki)
+
 * Documentation
  * [Features](https://github.com/NicoHood/HID/wiki/Features)
  * [Installation](https://github.com/NicoHood/HID/wiki/Installation)
