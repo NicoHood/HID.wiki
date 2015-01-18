@@ -2,4 +2,6 @@ Welcome to the HID wiki!
 
 Click the links on the sidebar to navigate.
 
-![Header Picture](pictures/header.jpg)
+You are allowed to add your projects to the 'Your Project' section.
+
+![Header Picture](wiki/pictures/header.jpg)
