@@ -1,6 +1,3 @@
-Installation
-============
-
 ##### 1. Grab the newest Arduino release
 HID-Project only works with the new Arduino IDE 1.5.8 or newer.
 I recommend you to use the new [IDE 1.6 rc1](https://groups.google.com/a/arduino.cc/d/msg/developers/2_GD40Sl6FA/OLWZMwaLJ3IJ).
@@ -19,7 +16,7 @@ Ensure that under 'File->Preferences' the correct sketchbook folder is selected.
 
 **Your sketchbook folder should look like this:**
 
-![Installation Picture](pictures/installation.png)
+![Installation Picture](wiki/pictures/installation.png)
 
 ##### 4. Add the keyword.txt for highlights (optional)
 If you like to, you can add the keywords.txt to your Arduino IDE so that words like 'Gamepad' are highlighted.
