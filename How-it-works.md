@@ -1,5 +1,3 @@
-How it works
-============
 For the Leonardo/Micro + HoodLoader2 its a modified version of the HID descriptors and USB-Core.
 This changes were made to improve the functions, add more devices and add u2 series compatibility.
 
