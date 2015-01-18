@@ -9,15 +9,11 @@ need the new HoodLoader2 (16u2) board definition files.
 #### 2. Select the USB-Core you want to use. You have 5 options here:
 * Extended (Keyboard+Leds, Mouse+Absolute, Consumer, System)
 * Gamepad (Keyboard+Leds, Mouse, Gamepad)
-* Custom (Your custom configuration, see below)
+* Custom (Your custom configuration, [see this](https://github.com/NicoHood/HID/wiki/Adding-custom-HID-report-descriptors))
 * Default Core (Standard Arduino Core)
 * No USB Core (No USB functions available, saves ram + flash)
 
 ![USB-Core Selection Picture](pictures/usb-core.png)
-
-To create a **custom HID report descriptor** you can edit the file in *avr/variants/leonardo_custom/pins_arduino.h*.
-Same for Micro and HoodLoader2. Not all HID reports are playing well together on all OS so I made these pre selections.
-With the custom report you can try it out yourself. Everything you need should be in the pins_arduino.h file.
 
 #### 3. Try the Basic HID examples for each HID device.
 
