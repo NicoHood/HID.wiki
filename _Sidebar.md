@@ -11,6 +11,7 @@
 
 **Examples/Projects**
  * [Custom HID](https://github.com/NicoHood/HID/wiki/Adding-custom-HID-report-descriptors)
+ * [USB-Serial](https://github.com/NicoHood/HID/wiki/USB-Serial)
  * [Arduino as ISP](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP)
  * [Midi Support](https://github.com/NicoHood/HID/wiki/Midi-Support)
  * [HID Bridge (HL2)](https://github.com/NicoHood/HID/wiki/HID-Bridge-%28HL2%29)
