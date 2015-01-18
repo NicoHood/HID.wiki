@@ -1,5 +1,3 @@
-For Developers
-==============
 If you deactivate some reports it can occur that windows will cause problems and recognize it as different device.
 While developing I had that much trouble that I had to change the PID. No way to repair the broken windows driver settings.
 So be careful if you change the source on your own with important PIDs.
