@@ -1,6 +1,4 @@
-**[Home](https://github.com/NicoHood/HID/wiki)**
-
-**Documentation**
+**[Documentation (Home)](https://github.com/NicoHood/HID/wiki)**
 * [Features](https://github.com/NicoHood/HID/wiki/Features)
 * [Installation](https://github.com/NicoHood/HID/wiki/Installation)
 * How to use
