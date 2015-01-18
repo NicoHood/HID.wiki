@@ -9,13 +9,13 @@
 * [Troubleshoot/FAQ](https://github.com/NicoHood/HID/wiki/Troubleshoot-FAQ)
 * [Known Bugs](https://github.com/NicoHood/HID/wiki/Known-Bugs)
 
-**Examples**
+**Examples/Projects**
  * [Arduino as ISP](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP)
  * [Midi Support](https://github.com/NicoHood/HID/wiki/Midi-Support)
  * [HID Bridge (HL2)](https://github.com/NicoHood/HID/wiki/HID-Bridge-%28HL2%29)
  * [Custom Firmwares (HL2)](https://github.com/NicoHood/HID/wiki/Custom-Firmware-%28HL2%29)
 
-**Other Information**
+**Additional Information**
  * [Useful Links/Credits](https://github.com/NicoHood/HID/wiki/Useful-Links-Credits)
  * [Your Projects](https://github.com/NicoHood/HID/wiki/Your-Projects)
  * [Developer Information](https://github.com/NicoHood/HID/wiki/Developer-Information)
