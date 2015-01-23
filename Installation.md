@@ -13,7 +13,8 @@ Installation has changed over the time. You don't have to modify the original co
 Put all files into *sketchbook/hardware/HID/*. **You have to rename the folder HID-master to HID.**
 Do not install the files as library since it's a hardware definition, not a library.
 
-Ensure that under 'File->Preferences' the correct sketchbook folder is selected. **Restart the IDE.**
+Ensure that under 'File->Preferences' the correct sketchbook folder is selected (sketchbook, not Arduino!). **Restart the IDE.**
+![preferences](preferences.png)
 
 **Your sketchbook folder should look like this:**
 
