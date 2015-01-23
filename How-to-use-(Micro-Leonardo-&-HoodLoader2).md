@@ -12,6 +12,8 @@ The Uno and Mega entry is just for advanced users who want to use the HID-APIs o
 * Default Core (Standard Arduino Core)
 * No USB Core (No USB functions available, saves ram + flash)
 
+If the device is not recognized correct after switching the USB-Core (which might happen) go to [troubleshoot](https://github.com/NicoHood/HID/wiki/Troubleshoot-FAQ) and have a look for any solutions.
+
 ![USB-Core Selection Picture](pictures/usb-core.png)
 
 #### 3. Try the Basic HID examples for each HID device.
