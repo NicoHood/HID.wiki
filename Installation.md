@@ -10,16 +10,19 @@ For Arduino Micro/Leonardo ignore this step.
 
 #### 3. Install the HID core files
 Installation has changed over the time. You don't have to modify the original core any more.
-Put all files into *sketchbook/hardware/HID/*. **You have to rename the folder HID-master to HID.**
-Do not install the files as library since it's a hardware definition, not a library.
 
-Ensure that under 'File->Preferences' the correct sketchbook folder is selected (sketchbook, not Arduino!). **Restart the IDE.**
+Ensure that under 'File->Preferences' the correct **sketchbook folder** is selected.
 
 ![preferences](pictures/preferences.png)
+
+Put all files into *sketchbook/hardware/HID/*. **You have to rename the folder HID-master to HID.**
+Do not install the files as library since it's a hardware definition, not a library.
 
 **Your sketchbook folder should look like this:**
 
 ![Installation Picture](pictures/installation.png)
+
+**Restart the IDE and read the how to use section.**
 
 #### 4. Add the keyword.txt for highlights (optional)
 If you like to, you can add the keywords.txt to your Arduino IDE so that words like 'Gamepad' are highlighted.
