@@ -7,6 +7,8 @@ Select the **Leonardo/Micro/16u2 board** and upload the Arduino as ISP sketch fr
 Now select the **board you want to flash** and under *Tools->Programmer->Arduino as ISP (Leonardo)*.
 Ensure the correct Serial port is selected, wires are also correct (SS Pin10, Pin4 for 16u2) and hit burn bootloader/upload via programmer.
 
+![BurningBootloader](pictures/BurningBootloader.png)
+
 Optional you could use the 16u2 with the older [HoodLoader1 firmware as ISP.](https://github.com/NicoHood/Hoodloader#16u2-as-isp-usage)
 
 #### Things I changed in the sketch:
