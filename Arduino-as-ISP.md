@@ -1,4 +1,4 @@
-You want to use your Arduino Leonardo/Micro/16u2/Uno/Mega as ISP as well? Here is a simple fix for the USB AVRs which should now work with any kind of Arduino (Uno and Mega as well).
+You want to use your Arduino Leonardo/Micro/16u2/Uno/Mega as ISP as well? Here is a simple fix for the USB AVRs which should now work with any kind of Arduino (Uno and Mega as well). This might be useful if you want to burn new bootloaders to bare 328 chips or the HoodLoader2 to a 16u2 with another Arduino.
 
 Select the **Leonardo/Micro/16u2 board** and upload the Arduino as ISP sketch from *sketchbook/hardware/hid/examples/Project/ArduinoISP* to your board.
 
