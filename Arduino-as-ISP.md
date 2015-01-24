@@ -2,6 +2,8 @@ You want to use your Arduino Leonardo/Micro/16u2/Uno/Mega as ISP as well? Here i
 
 Select the **Leonardo/Micro/16u2 board** and upload the Arduino as ISP sketch from *sketchbook/hardware/hid/examples/Project/ArduinoISP* to your board.
 
+![ArduinoISP](pictures/ArduinoISP.png)
+
 Now select the **board you want to flash** and under *Tools->Programmer->Arduino as ISP (Leonardo)*.
 Ensure the correct Serial port is selected, wires are also correct (SS Pin10, Pin4 for 16u2) and hit burn bootloader/upload via programmer.
 
