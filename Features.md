@@ -12,7 +12,8 @@
 * HID APIs are external usable now
 * USB Wakeup
 * Smaller flash/ram usage
-* More Serial functions
+* More USB Serial functions
+* Included the [SoftSerial fix from matthijskooijman](https://github.com/arduino/Arduino/pull/2032)
 * u2 Series support (with [HoodLoader2](https://github.com/NicoHood/HoodLoader2))
 * [HoodLoader1](https://github.com/NicoHood/HoodLoader) compatible legacy example
 * See change log for more additions and fixes
