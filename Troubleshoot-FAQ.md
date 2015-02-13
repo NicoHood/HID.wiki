@@ -8,6 +8,7 @@ You could also try a different/shorter USB cable.
 
 #### Switching the HID-Core
 might confuse the OS since the USB device changes completely from one second to the other.
+**This Problem should not appear anymore with HL2.0.4 and the newer drivers but still for Leonardo/Micro.**
 Therefore go to Printers and Devices on Windows and select remove. Reconnect your Arduino and maybe remove it again if its not working properly.
 Alternatively you can also restart your PC or use another USB PID (in the boards.txt) to see if its a Windows problem or not.
 If you change the USB PID the CDC Driver wont be loaded but you can always reupload a sketch in bootloader mode.
