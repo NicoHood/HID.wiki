@@ -1,7 +1,8 @@
 Feel free to add your projects with HID Project, HL1, HL2 here:
 
 * [Gamecube to PC Adapter](https://nicohood.wordpress.com/2015/02/10/diy-gamecube-to-usb-pc-adapter-with-arduino/)
-* [Be the first to add your project](www.arduino.cc)
+* [Car PC for Mercedes (german)](http://www.artifex-babel.de/de/car-pc/car-pc_de.html)
+* [Be the next to add your project](www.arduino.cc)
 
 Press
 -----
