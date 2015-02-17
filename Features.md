@@ -11,6 +11,9 @@
 * HID reports are easier to modify now
 * HID APIs are external usable now
 * USB Wakeup
+* Arduino as ISP support for USB AVRs
+* USB-Serial example
+* HID Bridge to control USB from the 328/2560
 * Smaller flash/ram usage
 * More USB Serial functions
 * Included the [SoftSerial fix from matthijskooijman](https://github.com/arduino/Arduino/pull/2032)
