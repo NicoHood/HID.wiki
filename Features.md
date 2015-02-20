@@ -1,4 +1,4 @@
-**Supported Arduinos (IDE 1.5.8 or higher!):**
+**Supported Arduinos (IDE 1.6 or higher!):**
 * Uno (with HoodLoader1 or 2)
 * Mega (with HoodLoader1 or 2)
 * Leonardo
