@@ -1,6 +1,7 @@
 **[Documentation (Home)](https://github.com/NicoHood/HID/wiki)**
 * [Features](https://github.com/NicoHood/HID/wiki/Features)
 * [Installation](https://github.com/NicoHood/HID/wiki/Installation)
+* [Updating](https://github.com/NicoHood/HID/wiki/Updating)
 * How to use
  * [Micro/Leonardo](https://github.com/NicoHood/HID/wiki/How-to-use-%28Micro-Leonardo-&-HoodLoader2%29)
  * [HoodLoader2](https://github.com/NicoHood/HID/wiki/How-to-use-%28Micro-Leonardo-&-HoodLoader2%29)
