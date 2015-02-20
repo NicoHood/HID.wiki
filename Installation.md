@@ -29,8 +29,4 @@ If you like to, you can add the keywords.txt to your Arduino IDE so that words l
 Replace the file in *arduino-1.6.0/lib/keywords.txt* with the *keywords.txt* provided in this project.
 
 #### 5. Updating to a newer HID-Project version
-If you want to update to a newer HID-Project version please read the documentation carefully again since the installation method might have changed (like from 1.8 to 2.0 to 2.1).
-
-If you want to upgrade from 2.1 to 2.2 just replace the sketchbook folder with the newer version. You need to install new HL2.0.4 drivers if you are using it.
-
-If you are using any dev version of the HID Project you might want to check for any updated if anything isn't working as excepted since the dev branch is frequently updated. Also make sure to download the latest HoodLoader2 board definition files if you also update the HID Project.
+See [this](https://github.com/NicoHood/HID/wiki/Updating).
