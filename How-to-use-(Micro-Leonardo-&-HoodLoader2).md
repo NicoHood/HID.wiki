@@ -12,7 +12,7 @@ The Uno and Mega entry is just for advanced users who want to use the HID-APIs o
 * Default Core (Standard Arduino HID: Keyboard, Mouse)
 * [No USB Functions](https://github.com/NicoHood/HID/wiki/No-USB-Functions) (No USB functions available, saves ram + flash)
 
-If the device is not recognized correct after switching the USB-Core (which might happen) go to [troubleshoot](https://github.com/NicoHood/HID/wiki/Troubleshoot-FAQ) and have a look for any solutions.
+If the device is not recognized correct after switching the USB-Core (which might happen) go to [troubleshoot](https://github.com/NicoHood/HID/wiki/Troubleshoot-FAQ) and have a look for any solutions. With HoodLoader2.0.4 Windows drivers this is now fixed for the u2 Series.
 
 ![USB-Core Selection Picture](pictures/usb-core.png)
 
