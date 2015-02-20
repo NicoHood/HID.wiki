@@ -3,7 +3,8 @@ In order to deactivate the USB Core select as Tools->USB-Core "No USB functions"
 ![USB-Core Selection Picture](pictures/usb-core.png)
 
 Due to a bad bootloader on Leonardo/Micro you have to always add a workaround to every sketch.
-**This is not needed for HoodLaoder2, this bootloader has a fix for that (and maybe other similar) problem.**
+**This is not needed for HoodLoader2, this bootloader has a fix for that (and maybe other similar) problem.
+HID Project 2.2 provides this ISR already in the board definition file, so no need to use this in the sketch anymore.**
 
 ```cpp
 // workaround for undefined USBCON has to be placed in every sketch
