@@ -77,7 +77,7 @@ promicro16.bootloader.lock_bits=0x2F
 promicro16.build.mcu=atmega32u4
 promicro16.build.f_cpu=16000000L
 promicro16.build.vid=0x1B4F
-promicro16.build.pid=0x9206
+#promicro16.build.pid=0x9206
 promicro16.build.usb_product="SparkFun Pro Micro"
 promicro16.build.core=arduino:arduino
 #promicro16.build.variant=promicro
@@ -87,14 +87,19 @@ promicro16.build.extra_flags={build.usb_flags}
 #HID Project needs to be installed https://github.com/NicoHood/HID
 promicro16.menu.usbcore.hid=Serial + Extended HID
 promicro16.menu.usbcore.hid.build.variant=HID:leonardo_hid
+promicro16.menu.usbcore.hid.build.pid=0x9206
 promicro16.menu.usbcore.gamepad=Serial + Gamepad HID
 promicro16.menu.usbcore.gamepad.build.variant=HID:leonardo_gamepad
+promicro16.menu.usbcore.gamepad.build.pid=0x9206
 promicro16.menu.usbcore.custom=Serial + Custom HID
 promicro16.menu.usbcore.custom.build.variant=HID:leonardo_custom
+promicro16.menu.usbcore.custom.build.pid=0x9206
 promicro16.menu.usbcore.USB_CORE=Default Core
 promicro16.menu.usbcore.USB_CORE.build.variant=HID:leonardo
+promicro16.menu.usbcore.USB_CORE.build.pid=0x9206
 promicro16.menu.usbcore.NO_USB=No USB functions
 promicro16.menu.usbcore.NO_USB.build.variant=HID:leonardo_no_usb
+promicro16.menu.usbcore.NO_USB.build.pid=0x9206
 ```
 
 ###Create a new, HID compatible hardware definition folder
