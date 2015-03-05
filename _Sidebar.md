@@ -10,7 +10,7 @@
  * [Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API)
  * [Mouse](https://github.com/NicoHood/HID/wiki/Mouse-API)
  * [Consumer](https://github.com/NicoHood/HID/wiki/Consumer-API)
- * System
+ * [System](https://github.com/NicoHood/HID/wiki/System-API)
  * Gamepad
  * [CDC Serial](https://github.com/NicoHood/HID/wiki/CDC-Serial-API)
 * [How it works](https://github.com/NicoHood/HID/wiki/How-it-works)
