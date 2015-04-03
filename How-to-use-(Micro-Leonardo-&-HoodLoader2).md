@@ -7,7 +7,7 @@ The Uno and Mega entry is just for advanced users who want to use the HID-APIs o
 
 #### 2. Select the USB-Core you want to use. You have 5 options here:
 * Extended (Keyboard+Leds, Mouse+Absolute, Consumer, System)
-* Gamepad (Keyboard+Leds, Mouse, Gamepad)
+* Gamepad (only Gamepad, nothing else usable soon, due to MAC bugs)
 * [Custom HID](https://github.com/NicoHood/HID/wiki/Adding-custom-HID-report-descriptors)(Your custom configuration)
 * Default Core (Standard Arduino HID: Keyboard, Mouse)
 * [No USB Functions](https://github.com/NicoHood/HID/wiki/No-USB-Functions) (No USB functions available, saves ram + flash)
