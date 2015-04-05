@@ -11,4 +11,5 @@ Install HoodLoader2 and flash the hex file. If it works please leave me some inf
 * https://github.com/ddiakopoulos/hiduino
 * http://hunt.net.nz/users/darran/weblog/5b7f8/Arduino_UNO_USB_MIDI_firmware.html
 * http://arduino.cc/en/Hacking/MidiWith8U2Firmware
+* https://github.com/rkistner/arcore
 * Also see [issue #2](https://github.com/NicoHood/HID/issues/2)
