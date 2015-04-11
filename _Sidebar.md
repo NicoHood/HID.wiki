@@ -11,7 +11,7 @@
  * [Mouse](https://github.com/NicoHood/HID/wiki/Mouse-API)
  * [Consumer](https://github.com/NicoHood/HID/wiki/Consumer-API)
  * [System](https://github.com/NicoHood/HID/wiki/System-API)
- * Gamepad
+ * [Gamepad](https://github.com/NicoHood/HID/wiki/Gamepad-API)
  * [CDC Serial](https://github.com/NicoHood/HID/wiki/CDC-Serial-API)
 * [How it works](https://github.com/NicoHood/HID/wiki/How-it-works)
 * [Troubleshoot/FAQ](https://github.com/NicoHood/HID/wiki/Troubleshoot-FAQ)
