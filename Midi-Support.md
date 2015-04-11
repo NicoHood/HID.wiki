@@ -1,4 +1,4 @@
-Some people have asked me about Midi support. It is not planned to integrate Midi into the HID-Project USB-Core since it is very complicated to do so.
+Some people have asked me about Midi support. Midi is available for testing: [issue #2](https://github.com/NicoHood/HID/issues/2) for 32u4 only.
 But I will work on a new Midi firmware for the 16u2 that supports of course Midi (HoodLoader2 only). A firmware is something like a pre-compiled sketch. With the difference
 that I wont use the Arduino IDE to create this firmware. I will use Lufa and a makefile to compile this firmware. This is more efficient.
 
