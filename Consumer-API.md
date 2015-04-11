@@ -2,45 +2,11 @@ This API is to control your PCs media player, browser or open special programs.
 
 You are able to press at maximum 4 different keys at the same time.
 
-#####Consumer_(void)
+####`Consumer_(void)`
 Consumer_ class. An instance is created by default called **Consumer**.
 Use **Consumer** with every function, e.g.: Consumer.begin();
 
-#####void begin(void)
-Releases all button presses. This is needed at the beginning of a sketch in order to send a clean HID report. This is normally used in the setup() function.
-
-#####void end(void)
-Has the same effect as begin().
-
-#####void write(uint16_t m)
-Presses and releases a key. This is the main function you want to use with this API.
-
-#####void press(uint16_t m)
-Pressed a key. Make sure to manually release it afterwards. This might be useful if you want to hold a button longer than just a short tick.
-
-#####void release(uint16_t m)
-Releases a single key. Use this after press() to manually release a specific key.
-
-#####void releaseAll(void)
-Releases all keys, equal to end()
-
-#####HID_ConsumerControlReport_Data_t
-```cpp
-typedef union{
-	// every usable Consumer key possible, up to 4 keys presses possible
-	uint8_t whole8[];
-	uint16_t whole16[];
-	uint32_t whole32[];
-	struct{
-		uint16_t key1;
-		uint16_t key2;
-		uint16_t key3;
-		uint16_t key4;
-	};
-} HID_ConsumerControlReport_Data_t;
-```
-
-#####Key Definitions
+####`Key Definitions`
 ```cpp
 // Media key definitions, see official USB docs for more
 #define MEDIA_FAST_FORWARD	0xB3
@@ -65,6 +31,41 @@ typedef union{
 #define CONSUMER_BROWSER_BOOKMARKS	0x22A
 ```
 
-#####Source
+####`void begin(void)`
+Releases all button presses. This is needed at the beginning of a sketch in order to send a clean HID report. This is normally used in the setup() function.
+
+####`void end(void)`
+Has the same effect as begin().
+
+####`void write(uint16_t m)`
+Presses and releases a key. This is the main function you want to use with this API.
+
+####`void press(uint16_t m)`
+Pressed a key. Make sure to manually release it afterwards. This might be useful if you want to hold a button longer than just a short tick.
+
+####`void release(uint16_t m)`
+Releases a single key. Use this after press() to manually release a specific key.
+
+####`void releaseAll(void)`
+Releases all keys, equal to end()
+
+####`HID_ConsumerControlReport_Data_t`
+```cpp
+typedef union{
+	// every usable Consumer key possible, up to 4 keys presses possible
+	uint8_t whole8[];
+	uint16_t whole16[];
+	uint32_t whole32[];
+	struct{
+		uint16_t key1;
+		uint16_t key2;
+		uint16_t key3;
+		uint16_t key4;
+	};
+} HID_ConsumerControlReport_Data_t;
+```
+
+####Example + Source
+* https://github.com/NicoHood/HID/blob/master/examples/HID_Basic/HID_Consumer/HID_Consumer.ino
 * https://github.com/NicoHood/HID/blob/master/avr/cores/hid/USB-Core/Consumer.h
 * https://github.com/NicoHood/HID/blob/master/avr/cores/hid/USB-Core/Consumer.cpp
