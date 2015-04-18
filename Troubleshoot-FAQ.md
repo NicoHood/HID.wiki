@@ -28,3 +28,6 @@ The current gamepad setting was tested under windows and ubuntu and seems to wor
 ![gamepad](pictures/gamepad.png)
 
 **If you have any other problem, open an issue on github or contact me on my blog.**
+
+####Cannot run program "{runtime.tools.avr-gcc.path}/bin/avr-g++":
+There were a few internal changes from 1.6.0/1 to 1.6.2 and newer. You have to upgrade your IDE to the latest release (1.6.3 at the date of writing this).
