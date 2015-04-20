@@ -8,8 +8,3 @@ Click the links on the sidebar to navigate.
 You are allowed to add your projects to the 'Your Projects' section.
 
 ![Header Picture](wiki/pictures/header.jpg)
-
-#Current bugs
-
-The Arduino IDE has a bug where you cannot use the examples properly.
-See [this issue](https://github.com/arduino/Arduino/issues/2997) for more information.
