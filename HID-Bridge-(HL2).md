@@ -4,6 +4,11 @@ If you want to control your USB device from the main MCU you have to somehow tra
 
 **A protocol is in work and will be published sooner or later.**
 
+###Temporary simple example
+I currently have no time to produce any good HID-Bridge, so you might want to do it on you own.
+Here is an idea how to do it:
+https://github.com/NicoHood/HID/commit/19c61d732affddae8d1c77cdbaf19b46102280e7
+
 Upload the Receiver sketch to the 16u2 and the Transmitter sketch to the main MCU. Here you have to select Arduino Uno/Mega HID-Project.
 
 ![Board Selection Picture](pictures/board.png)
