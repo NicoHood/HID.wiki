@@ -14,7 +14,7 @@ Make sure your HoodLoader2 software is up to date when you also update the HID-P
 See [this Adafruit tutorial](https://learn.adafruit.com/add-boards-arduino-v164?view=all)
 on how to install additional boards/cores. Instead of using their .json url use this one:
 
-https://raw.githubusercontent.com/per1234/HID/boards-manager-install-test/package_NicoHood_HID_index.json
+https://raw.githubusercontent.com/NicoHood/HID/master/package_NicoHood_HID_index.json
 
 #####b) Manual Installation
 Installation has changed over the time. You don't have to modify the original core any more.
