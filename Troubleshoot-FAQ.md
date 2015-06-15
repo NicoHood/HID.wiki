@@ -38,5 +38,5 @@ to your desired VID/PID. **Restart the IDE.**
 
 Each HID Core has a different PID setting. Meaning for especially HL2 the extended core has a different PID than the Gamepad core. This is to avoid problems with windows drivers. If you play with the PIDs make sure to use some you will never use again so it doesn't mess up your drivers (windows only problem). Don't use VIDs/PIDs you are not allowed to use.
 
-https://github.com/NicoHood/HID/blob/master/avr/boards.txt#L28
-https://github.com/NicoHood/HID/blob/master/avr/boards.txt#L38
+* https://github.com/NicoHood/HID/blob/master/avr/boards.txt#L28
+* https://github.com/NicoHood/HID/blob/master/avr/boards.txt#L38
