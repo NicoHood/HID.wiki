@@ -31,3 +31,12 @@ The current gamepad setting was tested under windows and ubuntu and seems to wor
 
 ####Cannot run program "{runtime.tools.avr-gcc.path}/bin/avr-g++":
 There were a few internal changes from 1.6.0/1 to 1.6.2 and newer. You have to upgrade your IDE to the latest release (1.6.3 at the date of writing this).
+
+####Change the PID/VID
+Simply edit those two lines for your board (might not be Leonardo, so edit the correct file)
+to your desired VID/PID. **Restart the IDE.**
+
+Each HID Core has a different PID setting. Meaning for especially HL2 the extended core has a different PID than the Gamepad core. This is to avoid problems with windows drivers. If you play with the PIDs make sure to use some you will never use again so it doesn't mess up your drivers (windows only problem). Don't use VIDs/PIDs you are not allowed to use.
+
+https://github.com/NicoHood/HID/blob/master/avr/boards.txt#L28
+https://github.com/NicoHood/HID/blob/master/avr/boards.txt#L38
