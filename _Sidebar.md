@@ -9,6 +9,7 @@
 * [API Documentation](https://github.com/NicoHood/HID/wiki/API-Documentation)
  * [Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API)
  * [Mouse](https://github.com/NicoHood/HID/wiki/Mouse-API)
+ * [Absolute Mouse](https://github.com/NicoHood/HID/wiki/AbsoluteMouse-API)
  * [Consumer](https://github.com/NicoHood/HID/wiki/Consumer-API)
  * [System](https://github.com/NicoHood/HID/wiki/System-API)
  * [Gamepad](https://github.com/NicoHood/HID/wiki/Gamepad-API)
