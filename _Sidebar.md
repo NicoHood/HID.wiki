@@ -1,5 +1,4 @@
 **[Documentation (Home)](https://github.com/NicoHood/HID/wiki)**
-* [Features](https://github.com/NicoHood/HID/wiki/Features)
 * [Installation](https://github.com/NicoHood/HID/wiki/Installation)
 * [API Documentation](https://github.com/NicoHood/HID/wiki/API-Documentation)
  * [Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API)
