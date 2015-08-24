@@ -9,7 +9,6 @@
  * [System](https://github.com/NicoHood/HID/wiki/System-API)
  * [Gamepad](https://github.com/NicoHood/HID/wiki/Gamepad-API)
  * [MIDI](https://github.com/arduino-libraries/MIDIUSB)
-* [How it works](https://github.com/NicoHood/HID/wiki/How-it-works)
 * [Troubleshoot/FAQ](https://github.com/NicoHood/HID/wiki/Troubleshoot-FAQ)
 * [Known Bugs](https://github.com/NicoHood/HID/wiki/Known-Bugs)
 
