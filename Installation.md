@@ -1,6 +1,8 @@
 #### 1. Grab the newest Arduino release
 HID-Project only works with the new [Arduino IDE 1.6 or newer](http://arduino.cc/en/Main/Software).
 
+Version 2.4 is now a library again, not a hardware folder!
+
 **For version 2.4 [IDE 1.6.6 with this PR is required.](https://github.com/arduino/Arduino/pull/3697)
 v2.4 is now a library, not a Hardware definition file. V2.4 can be found in the [dev branch](https://github.com/NicoHood/HID/tree/dev_2_4).**
 
