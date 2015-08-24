@@ -9,7 +9,4 @@
  * [Gamepad](https://github.com/NicoHood/HID/wiki/Gamepad-API)
  * [MIDI](https://github.com/arduino-libraries/MIDIUSB)
 * [Troubleshoot/FAQ](https://github.com/NicoHood/HID/wiki/Troubleshoot-FAQ)
-
-**Additional Information**
- * [Useful Links/Credits](https://github.com/NicoHood/HID/wiki/Useful-Links-Credits)
- * [Your Projects](https://github.com/NicoHood/HID/wiki/Your-Projects)
+* [Useful Links/Credits](https://github.com/NicoHood/HID/wiki/Useful-Links-Credits)
