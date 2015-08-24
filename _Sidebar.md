@@ -14,6 +14,3 @@
 **Additional Information**
  * [Useful Links/Credits](https://github.com/NicoHood/HID/wiki/Useful-Links-Credits)
  * [Your Projects](https://github.com/NicoHood/HID/wiki/Your-Projects)
- * [HID Bridge (HL2)](https://github.com/NicoHood/HID/wiki/HID-Bridge-%28HL2%29)
- * [Custom Firmwares (HL2)](https://github.com/NicoHood/HID/wiki/Custom-Firmware-%28HL2%29)
- * [Developer Information](https://github.com/NicoHood/HID/wiki/Developer-Information)
