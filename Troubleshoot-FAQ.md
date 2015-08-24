@@ -1,6 +1,3 @@
-#### Error: Selected board depends on 'HID' core (not installed)
-See [issue #9](https://github.com/NicoHood/HID/issues/9).
-
 #### Any random weird problem
 is mostly solved by a pc reboot or a port switching. Try another (USB2.0) port if you have any problems with your device.
 You might also try it on another pc to see if your OS mixes up drivers. Once I had a problem with my USB-Hub, so ensure to connect it directly.
@@ -29,14 +26,15 @@ The current gamepad setting was tested under windows and ubuntu and seems to wor
 
 **If you have any other problem, open an issue on github or contact me on my blog.**
 
-####Cannot run program "{runtime.tools.avr-gcc.path}/bin/avr-g++":
-There were a few internal changes from 1.6.0/1 to 1.6.2 and newer. You have to upgrade your IDE to the latest release (1.6.3 at the date of writing this).
-
 ####Change the PID/VID
 Simply edit those two lines for your board (might not be Leonardo, so edit the correct file)
 to your desired VID/PID. **Restart the IDE.**
 
-Each HID Core has a different PID setting. Meaning for especially HL2 the extended core has a different PID than the Gamepad core. This is to avoid problems with windows drivers. If you play with the PIDs make sure to use some you will never use again so it doesn't mess up your drivers (windows only problem). Don't use VIDs/PIDs you are not allowed to use.
+* https://github.com/arduino/Arduino/blob/master/hardware/arduino/avr/boards.txt#L290-L291
 
-* https://github.com/NicoHood/HID/blob/master/avr/boards.txt#L28
-* https://github.com/NicoHood/HID/blob/master/avr/boards.txt#L38
+####Custom Firmwares
+Some devices like Android phones don't recognize the Arduino IDEs USB-Core correct. Thats because it acts as Virtual Serial Comport (CDC) and HID device at the same time. For those of you who want to use the 16u2 as Keyboard only without this CDC device you have to use custom firmwares to do so.
+
+These firmwares respond to a special serial protocol sent and controlled by the main MCU (328/2560). The protocol is the same as the [HID Bridge](https://github.com/NicoHood/HID/wiki/HID-Bridge-%28HL2%29) and is controlled the same way. They are coded with Lufa and not the Arduino IDE. This USB API allows more flexibility and more stable USB devices. You have to flash the firmwares with avrdude if HL2 is installed on your 16u2. If you still have the DFU bootloader on your 16u2 you may use Flip for Windows as well.
+
+**These firmwares are under construction and will be added sooner or later**
