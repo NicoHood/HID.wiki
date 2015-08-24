@@ -13,9 +13,7 @@
 * [Arduino ISP fix](https://petervanhoyweghen.wordpress.com/2012/09/16/arduinoisp-on-the-leonardo/)
 * A lot of searching through the web
 * The awesome official Arduino IRC chat!
-* [The NicoHood Protocol ^.^](https://github.com/NicoHood/NicoHoodProtocol)
+* [The NicoHood Protocol](https://github.com/NicoHood/NicoHoodProtocol)
 * See HoodLoader1&2 repository for more credits/links
 * [Hackaday post about HoodLoader2](hackaday.com/2014/11/30/using-the-second-microcontroller-on-an-arduino)
 * [Gamecube to PC adapter](https://github.com/NicoHood/Nintendo)
-* See http://nicohood.wordpress.com/ for more tutorials, projects and contact.
-* For donations please contact me on my blog :)
