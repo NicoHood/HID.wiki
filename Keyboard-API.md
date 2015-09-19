@@ -1,4 +1,4 @@
-### Standard Keyboard
+### Improved Keyboard
 
 http://arduino.cc/en/Reference/MouseKeyboard
 
