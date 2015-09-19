@@ -1,7 +1,7 @@
 **[Documentation (Home)](https://github.com/NicoHood/HID/wiki)**
 * [Installation](https://github.com/NicoHood/HID/wiki/Installation)
 * [API Documentation](https://github.com/NicoHood/HID/wiki/API-Documentation)
- * [Standard Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#standard-keyboard)
+ * [Improved Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#improved-keyboard)
  * [NKRO Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#nkro-keyboard)
  * [Teensy Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#teensy-keyboard)
  * [Mouse](https://github.com/NicoHood/HID/wiki/Mouse-API)
