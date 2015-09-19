@@ -3,7 +3,7 @@
 * Mega (with HoodLoader2)
 * Leonardo
 * (Pro)Micro
-* Any other 8u2/16u/at90usb8/162/32u2/32u4 compatible board
+* Any other 8u2/16u2/at90usb8/162/32u2/32u4 compatible board
 
 **Supported HID devices:**
 * Keyboard with Leds out (modifiers + 6 keys pressed at the same time)
