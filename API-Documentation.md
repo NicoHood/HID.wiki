@@ -1,12 +1,13 @@
-####Supported Arduinos (IDE 1.6.6 or higher!):
+**Supported Arduinos (IDE 1.6.6 or higher!):**
 * Uno (with HoodLoader2)
 * Mega (with HoodLoader2)
 * Leonardo
 * (Pro)Micro
-* Any other 8u2/16u/at90usb162/32u2/32u4 compatible board
+* Any other 8u2/16u/at90usb8/162/32u2/32u4 compatible board
 
-####Supported HID devices:
-* Keyboard ~~with Leds out (modifiers + 6 keys pressed at the same time)~~
+**Supported HID devices:**
+* Keyboard with Leds out (modifiers + 6 keys pressed at the same time)
+* NKRO Keyboard with Leds out (press up to 113 keys at the same time)
 * Mouse (5 buttons, move, wheel)
 * Absolute Mouse
 * Consumer/Media Keys (4 keys for music player, web browser and more)
