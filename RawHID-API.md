@@ -2,3 +2,5 @@ Not supported yet. With the new pluggable HID it will be possible soon. ReportID
 
 https://www.pjrc.com/teensy/rawhid.html
 https://www.pjrc.com/teensy/hid_listen.html
+
+**Keyboard boot protocol needs to be deactivated.**
