@@ -9,7 +9,7 @@
  * [Consumer](https://github.com/NicoHood/HID/wiki/Consumer-API)
  * [System](https://github.com/NicoHood/HID/wiki/System-API)
  * [Gamepad](https://github.com/NicoHood/HID/wiki/Gamepad-API)
- * [Raw HID](https://github.com/NicoHood/HID/wiki/RawHID)
+ * [Raw HID](https://github.com/NicoHood/HID/wiki/RawHID-API)
  * [MIDI](https://github.com/arduino-libraries/MIDIUSB)
 * [Troubleshoot/FAQ](https://github.com/NicoHood/HID/wiki/Troubleshoot-FAQ)
 * [Useful Links/Credits](https://github.com/NicoHood/HID/wiki/Useful-Links-Credits)
