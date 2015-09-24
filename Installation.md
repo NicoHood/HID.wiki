@@ -1,12 +1,9 @@
-#### 1. Grab the newest Arduino release
-HID-Project only works with the new [Arduino IDE 1.6 or newer](https://github.com/arduino/Arduino/pull/3697#issuecomment-134308896).
+#### 1. Grab the latest Arduino release
+HID-Project only works with the new [Arduino IDE 1.6.6 or newer](https://www.arduino.cc/en/Main/Software).
 
-Version 2.4 is now a library again, not a hardware folder!
+#### 2. Install the library
+Version 2.4 is now a library again, not a hardware definition folder!
 
-**For version 2.4 [IDE 1.6.6 with this PR is required.](https://github.com/arduino/Arduino/pull/3697#issuecomment-134308896)
-v2.4 is now a library, not a Hardware definition file. V2.4 can be found in the [dev branch](https://github.com/NicoHood/HID/tree/dev_2_4).**
-
-####2. Install the library
 Download the zip, extract and remove the "-master" of the folder. You can also use the library manager to install this library. Official instructions on how to install a library can be [found here](http://arduino.cc/en/pmwiki.php?n=Guide/Libraries).
 
 #### 3. Install HoodLoader2 (Arduino Uno/Mega only)
