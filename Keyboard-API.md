@@ -5,7 +5,7 @@ http://arduino.cc/en/Reference/MouseKeyboard
 Added Keycode support.
 Added Led support. Led function can be disabled in HID_Project.h
 
-UK Layout can be activated via HID-Project.h file. All other languages are NOT supported and default to US_ENGLISH.
+UK Layout can be activated via HID-Project.h file. All other languages are NOT supported and default to US_ENGLISH. Other layouts are not possible because the [API does not support ALT+GR combined ascii lookup tables](https://github.com/NicoHood/HID/issues/22). Please use the TeensyKeyboard API if you need to use a different layout.
 
 **Supported Layouts:**
 * US_ENGLISH
