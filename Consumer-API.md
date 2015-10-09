@@ -2,9 +2,26 @@ This API is to control your PCs media player, browser or open special programs.
 
 You are able to press at maximum 4 different keys at the same time.
 
-####`Consumer_(void)`
+####Consumer
 Consumer_ class. An instance is created by default called **Consumer**.
 Use **Consumer** with every function, e.g.: Consumer.begin();
+```cpp
+class Consumer_ {
+public:
+	Consumer_(void);
+
+	void begin(void);
+	void end(void);
+
+	void write(uint16_t m);
+	void press(uint16_t m);
+	void release(uint16_t m);
+	void releaseAll(void);
+private:
+	HID_ConsumerControlReport_Data_t _report;
+};
+extern Consumer_ Consumer;
+```
 
 ####`Key Definitions`
 ```cpp
