@@ -1,10 +1,3 @@
-**Supported Arduinos (IDE 1.6.6 or higher!):**
-* Uno (with [HoodLoader2](https://github.com/NicoHood/HoodLoader2))
-* Mega (with [HoodLoader2](https://github.com/NicoHood/HoodLoader2))
-* Leonardo
-* (Pro)Micro
-* Any other 8u2/16u2/at90usb8/162/32u2/32u4 compatible board
-
 ####Single and multi report HID devices
 HID Project introduced a lot of new features. To use them the previously used multi report does not support all features (without side effects/bugs e.g. more than 1 Gamepad glitches). Because of that I added single reports as well. But what does this mean?
 
@@ -14,6 +7,12 @@ The difference you should care about is the **endpoint limitation** of the micro
 
 This means especially for the 8/16/32u2 you want to use the multi reports (which only use 1 endpoint even with multiple devices) but may have less features (such a leds or boot keyboard support). Or you decide on using only a BootKeyboard and nothing else. With the 32u4 you have more room to play with. Deactivating the CDC Serial is currently not possible, maybe soon (part of the Arduino IDE, not my "fault").
 
+**Supported Arduinos (IDE 1.6.6 or higher!):**
+* Uno (with [HoodLoader2](https://github.com/NicoHood/HoodLoader2))
+* Mega (with [HoodLoader2](https://github.com/NicoHood/HoodLoader2))
+* Leonardo
+* (Pro)Micro
+* Any other 8u2/16u2/at90usb8/162/32u2/32u4 compatible board
 
 **Supported HID devices:**
 * Keyboard with Leds out (modifiers + 6 keys pressed at the same time)
