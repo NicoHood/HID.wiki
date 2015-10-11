@@ -10,6 +10,6 @@ Official instructions on how to install a library can be [found here](http://ard
 For Arduino Micro/Leonardo ignore this step.
 
 For Arduino Uno/Mega first install [HoodLoader2](https://github.com/NicoHood/HoodLoader2) on your 16u2 + the needed software files.
-Make sure your HoodLoader2 software is up to date when you also update the HID-Project files.
+Make sure your HoodLoader2 software is up to date when you also update the HID Project.
 
 [HoodLoader1](https://github.com/NicoHood/HoodLoader) is no longer supported.
