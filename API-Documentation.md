@@ -7,6 +7,8 @@ The difference you should care about is the **endpoint limitation** of the micro
 
 This means especially for the 8/16/32u2 you want to use the multi reports (which only use 1 endpoint even with multiple devices) but may have less features (such a leds or boot keyboard support). Or you decide on using only a BootKeyboard and nothing else. With the 32u4 you have more room to play with. Deactivating the CDC Serial is currently not possible, maybe soon (part of the Arduino IDE, not my "fault").
 
+Multi reports use the pluggable HID of the Arduino IDE. This adds some more overhead to the HID API. If you can avoid this, use single report devices.
+
 **Supported Arduinos (IDE 1.6.6 or higher!):**
 * Uno (with [HoodLoader2](https://github.com/NicoHood/HoodLoader2))
 * Mega (with [HoodLoader2](https://github.com/NicoHood/HoodLoader2))
