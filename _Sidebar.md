@@ -1,9 +1,10 @@
 **[Documentation (Home)](https://github.com/NicoHood/HID/wiki)**
 * [Installation](https://github.com/NicoHood/HID/wiki/Installation)
 * [API Documentation](https://github.com/NicoHood/HID/wiki/API-Documentation)
- * [Improved Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#improved-keyboard)
- * [NKRO Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#nkro-keyboard)
- * [Teensy Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#teensy-keyboard)
+ * [Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API)
+  * [Improved Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#improved-keyboard)
+  * [NKRO Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#nkro-keyboard)
+  * [Teensy Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#teensy-keyboard)
  * [Mouse](https://github.com/NicoHood/HID/wiki/Mouse-API#improved-mouse)
  * [Absolute Mouse](https://github.com/NicoHood/HID/wiki/Mouse-API#absolute-mouse)
  * [Consumer](https://github.com/NicoHood/HID/wiki/Consumer-API)
