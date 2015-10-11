@@ -1,9 +1,19 @@
 **Supported Arduinos (IDE 1.6.6 or higher!):**
-* Uno (with HoodLoader2)
-* Mega (with HoodLoader2)
+* Uno (with [HoodLoader2](https://github.com/NicoHood/HoodLoader2))
+* Mega (with [HoodLoader2](https://github.com/NicoHood/HoodLoader2))
 * Leonardo
 * (Pro)Micro
 * Any other 8u2/16u2/at90usb8/162/32u2/32u4 compatible board
+
+####Single and multi report HID devices
+HID Project introduced a lot of new features. To use them the previously used multi report does not support all features (without side effects/bugs e.g. more than 1 Gamepad glitches). Because of that I added single reports as well. But what does this mean?
+
+You can declare HID devices in two ways: Each device gets it own report or you smash them all together. Last open we used till 2.3. With 2.4 both options are supported and they have their pro and cons. All basic features should be possible with a multireport. You can have a look at the specific API documentation which report type is supported with what name (example: Keyboard vs BootKeyboard).
+
+The difference you should care about is the **endpoint limitation** of the microcontrollers. The 32u4 has 6 USB endpoints and the 8/16/32u2 series only 4 (with less USB_EP_SIZE on top of that:  64 vs 16 bytes). This means that you can only add a limited number of devices. The CDC Serial uses 3 endpoints. This means you can add up to **3 devices for the 32u4 and 1 for the 8/16/32u2**. If you add more, some will be ignored.
+
+This means especially for the 8/16/32u2 you want to use the multi reports (which only use 1 endpoint even with multiple devices) but may have less features (such a leds or boot keyboard support). Or you decide on using only a BootKeyboard and nothing else. With the 32u4 you have more room to play with. Deactivating the CDC Serial is currently not possible, maybe soon (part of the Arduino IDE, not my "fault").
+
 
 **Supported HID devices:**
 * Keyboard with Leds out (modifiers + 6 keys pressed at the same time)
@@ -14,7 +24,7 @@
 * System Key (for PC standby/shutdown)
 * Gamepad (32 buttons, 4 16bit axis, 2 8bit axis, 2 D-Pads)
 
-####Some experiments showed that:
+####Some experiments showed that (regarding multi reports only):
 * Make sure to not use too many HID devices at once. This can cause trouble with some OS.
 * Changing the devices causes driver problems under Windows
 * Mouse + Keyboard + System + Consumer works fine
