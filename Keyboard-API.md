@@ -2,7 +2,15 @@
 
 http://arduino.cc/en/Reference/MouseKeyboard
 
-Added Keycode support.
+The improved keyboard has all of the features the normal Arduino keyboard also has. This means your sketches are 100% compatible. Its adds the following features:
+
+* Uses a multireport
+* Added direct keycode support
+* Added UK Layout support (see below)
+* Not BIOS compatible (UEFI might still work)
+* No led support
+
+Some newer UEFI PCs might support this keyboard as well. BIOS PCs and some other UEFI PCs dont. Please refer to the [BootKeyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#boot-keyboard) then.
 
 UK Layout can be activated via HID-Project.h file. All other languages are NOT supported and default to US_ENGLISH. Other layouts are not possible because the [API does not support ALT+GR combined ascii lookup tables](https://github.com/NicoHood/HID/issues/22). Please use the TeensyKeyboard API if you need to use a different layout.
 
@@ -11,9 +19,10 @@ UK Layout can be activated via HID-Project.h file. All other languages are NOT s
 * UNITED_KINGDOM
 
 ### Boot Keyboard
-Works similar as the improved keyboard. This uses a **single report**.
+Inherits all features from the improved keyboard. This uses a **single report**. You do not essentially need to use this only for BIOS compatibility, this is just and addition to the keyboard. The main differences are:
 
-* Works with BIOS
+* Uses a single report
+* Works with BIOS (and normal PC mode)
 * 8 Leds (Shift, Caps Lock, etc.)
 
 ### NKRO Keyboard
