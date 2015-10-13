@@ -4,11 +4,11 @@ Useful links:
 * https://www.pjrc.com/teensy/rawhid.html
 * https://www.pjrc.com/teensy/hid_listen.html
 
-**Keyboard boot protocol needs to be deactivated. (or built a proper API yourself )**
+A patched version of the program linked above can be found inside the extras folder.
+Receiving works with up to N bytes, sending just in the USB_EP_SIZE (16 or 64).
+Needs further testing. Should work under windows as well, but not tested.
 
 ```
   RAWHID_USAGE_PAGE 0xFFC0 // recommended: 0xFF00 to 0xFFFF
   RAWHID_USAGE    0x0C00 // recommended: 0x0100 to 0xFFFF
-  RAWHID_TX_SIZE 15 // 1 byte for report ID
-  RAWHID_RX_SIZE 15 // 1 byte for report ID
 ```
