@@ -8,6 +8,8 @@ A patched version of the program linked above can be found inside the extras fol
 Receiving works with up to N bytes, sending just in the USB_EP_SIZE (16 or 64).
 Needs further testing. Should work under windows as well, but not tested.
 
+As stated in the links above you need to add a udev rule or need root access to the hid device.
+
 ```
   RAWHID_USAGE_PAGE 0xFFC0 // recommended: 0xFF00 to 0xFFFF
   RAWHID_USAGE    0x0C00 // recommended: 0x0100 to 0xFFFF
