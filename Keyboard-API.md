@@ -12,17 +12,17 @@ The improved keyboard has all of the features the normal Arduino keyboard also h
 
 Some newer UEFI PCs might support this keyboard as well. BIOS PCs and some other UEFI PCs dont. Please refer to the [BootKeyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#boot-keyboard) then.
 
-UK Layout can be activated via HID-Project.h file. All other languages are NOT supported and default to US_ENGLISH. Other layouts are not possible because the [API does not support ALT+GR combined ascii lookup tables](https://github.com/NicoHood/HID/issues/22). Please use the TeensyKeyboard API if you need to use a different layout.
+All other languages than US are NOT supported. Other layouts are not possible because the [API does not support ALT+GR combined ascii lookup tables](https://github.com/NicoHood/HID/issues/22). Please use the TeensyKeyboard API if you need to use a different layout.
 
 **Supported Layouts:**
 * US_ENGLISH
-* UNITED_KINGDOM
 
 ### Boot Keyboard
 Inherits all features from the improved keyboard. This uses a **single report**. You do not essentially need to use this only for BIOS compatibility, this is just and addition to the keyboard. The main differences are:
 
 * Uses a single report
 * Works with BIOS (and normal PC mode)
+* Could work with smartphones (feedback appreciated)
 * 8 Leds (Shift, Caps Lock, etc.)
 
 ### NKRO Keyboard
