@@ -6,9 +6,12 @@ The improved keyboard has all of the features the normal Arduino keyboard also h
 
 * Uses a multireport
 * Added direct keycode support
-* Added UK Layout support (see below)
 * Not BIOS compatible (UEFI might still work)
 * No led support
+* Improved API
+* More keys are available (like volume control)
+
+The [original key definitions](https://www.arduino.cc/en/Reference/KeyboardModifiers) still work, just make sure you use the name, not the number. `Keyboard.write(0xB0);` will not work, use `Keyboard.write(KEY_RETURN);` instead.
 
 Some newer UEFI PCs might support this keyboard as well. BIOS PCs and some other UEFI PCs dont. Please refer to the [BootKeyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#boot-keyboard) then.
 
