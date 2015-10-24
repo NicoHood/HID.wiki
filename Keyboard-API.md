@@ -2,16 +2,17 @@
 
 http://arduino.cc/en/Reference/MouseKeyboard
 
-The improved keyboard has all of the features the normal Arduino keyboard also has. This means your sketches are 100% compatible. Its adds the following features:
+The improved keyboard has all of the features the normal Arduino keyboard also has.
+This means your sketches are almost 100% compatible. Its adds the following features:
 
-* Uses a multireport
-* Added direct keycode support
-* Not BIOS compatible (UEFI might still work)
-* No led support
 * Improved API
+* Added raw keycode support
 * More keys are available (like volume control)
+* Added consumer keys (linux)
 
 The [original key definitions](https://www.arduino.cc/en/Reference/KeyboardModifiers) still work, just make sure you use the name, not the number. `Keyboard.write(0xB0);` will not work, use `Keyboard.write(KEY_RETURN);` instead.
+
+The Improved Keyboard API is available as single (**BootKeyboard**) and multi report (**Keyboard**). BootKeyboard adds some more functions such as Led and BIOS support.
 
 Some newer UEFI PCs might support this keyboard as well. BIOS PCs and some other UEFI PCs dont. Please refer to the [BootKeyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#boot-keyboard) then.
 
