@@ -15,15 +15,20 @@ Multi reports use the pluggable HID, while single report use the pluggable USB o
 * Leonardo
 * (Pro)Micro
 * Any other 8u2/16u2/at90usb8/162/32u2/32u4 compatible board
+* No SAM/ARM support (Due, Zero etc)
 
 **Supported HID devices:**
-* Keyboard with Leds out (modifiers + 6 keys pressed at the same time)
+* Keyboard with Leds out (8 modifiers + 6 keys pressed at the same time, + 1 limited linux consumer key)
+* ~~Teensy Keyboard with different keyboard layouts (german, french and many more)~~ soon
 * NKRO Keyboard with Leds out (press up to 113 keys at the same time)
 * Mouse (5 buttons, move, wheel)
+* BootKeyboard/BootMouse BIOS protocol support
 * Absolute Mouse
 * Consumer/Media Keys (4 keys for music player, web browser and more)
 * System Key (for PC standby/shutdown)
 * Gamepad (32 buttons, 4 16bit axis, 2 8bit axis, 2 D-Pads)
+* RawHID
+* Each device is available as single or multi report device (except RawHID)
 
 ####Some experiments showed that (regarding multi reports only):
 * Make sure to not use too many HID devices at once. This can cause trouble with some OS.
@@ -38,6 +43,5 @@ Multi reports use the pluggable HID, while single report use the pluggable USB o
 * XBMC 13.1 (a Media Center, now Kodi) uses Gamepad input. Its seems to not work and may cause weird errors. Even with a standard Gamepad I have these errors. Just want to mention it here.
 
 ####More specific key definitions for the HID devices can be found here:
-* https://github.com/NicoHood/HID/blob/master/avr/cores/hid/USB-Core/HIDTables.h
 * http://www.usb.org/developers/hidpage/Hut1_12v2.pdf
 * http://www.usb.org/developers/hidpage/HID1_11.pdf
