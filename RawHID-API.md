@@ -3,6 +3,8 @@ Not supported yet. With the new pluggable HID it will be possible soon. ReportID
 Useful links:
 * https://www.pjrc.com/teensy/rawhid.html
 * https://www.pjrc.com/teensy/hid_listen.html
+* http://www.signal11.us/oss/hidapi/
+* http://www.signal11.us/oss/hidapi/hidapi/doxygen/html/group__API.html
 
 A patched version of the program linked above can be found inside the extras folder.
 Receiving works with up to N bytes, sending just in the USB_EP_SIZE (16 or 64).
