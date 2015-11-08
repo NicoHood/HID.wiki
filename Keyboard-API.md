@@ -9,6 +9,7 @@ This means your sketches are almost 100% compatible. Its adds the following feat
 * Added raw keycode support
 * More keys are available (like volume control)
 * Added consumer keys (linux)
+* Supports [feature reports](https://github.com/NicoHood/HID/wiki/RawHID-API)
 
 The [original key definitions](https://www.arduino.cc/en/Reference/KeyboardModifiers) still work, just make sure you use the name, not the number. `Keyboard.write(0xB0);` will not work, use `Keyboard.write(KEY_RETURN);` instead.
 
