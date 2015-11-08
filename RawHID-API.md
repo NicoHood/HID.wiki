@@ -1,4 +1,4 @@
-Not supported yet. With the new pluggable HID it will be possible soon. ReportIDs dont work with RAW HID under Windows.
+Working examples can be found in the example folder. Feature and out reports are both supported.
 
 Useful links:
 * https://www.pjrc.com/teensy/rawhid.html
@@ -7,11 +7,15 @@ Useful links:
 * http://www.signal11.us/oss/hidapi/hidapi/doxygen/html/group__API.html
 
 A patched version of the program linked above can be found inside the extras folder.
-Receiving works with up to N bytes, sending just in the USB_EP_SIZE (16 or 64).
+The example is **far away from being perfect**. I recommend you to use the hidapi instead.
 Needs further testing. Should work under windows as well, but not tested.
 
-As stated in the links above you need to add a udev rule or need root access to the hid device.
+As stated in the links above you need to add a udev rule or need root access (sudo) to open the hid device. A full, more detailed udev.rules file can be found inside the /extras folder of the library. For a quick version use this command:
+```bash
+echo "SUBSYSTEMS=="usb", ATTRS{idVendor}=="2341", MODE:="0666"" | sudo tee /etc/udev/rules.d/ArduinoRawHID.rules
+```
 
+Usage pages (seems to be useless for programs):
 ```
   RAWHID_USAGE_PAGE 0xFFC0 // recommended: 0xFF00 to 0xFFFF
   RAWHID_USAGE    0x0C00 // recommended: 0x0100 to 0xFFFF
