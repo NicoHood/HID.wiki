@@ -9,7 +9,6 @@ This means your sketches are almost 100% compatible. Its adds the following feat
 * Added raw keycode support
 * More keys are available (like volume control)
 * Added consumer keys (linux)
-* Supports [feature reports](https://github.com/NicoHood/HID/wiki/RawHID-API)
 
 The [original key definitions](https://www.arduino.cc/en/Reference/KeyboardModifiers) still work, just make sure you use the name, not the number. `Keyboard.write(0xB0);` will not work, use `Keyboard.write(KEY_RETURN);` instead.
 
@@ -29,6 +28,7 @@ Inherits all features from the improved keyboard. This uses a **single report**.
 * Works with BIOS (and normal PC mode)
 * Could work with smartphones (feedback appreciated)
 * 8 Leds (Shift, Caps Lock, etc.)
+* Supports [feature reports](https://github.com/NicoHood/HID/wiki/RawHID-API)
 
 ### NKRO Keyboard
 Consists of 8 Modifiers + 104 fixed Ascii keys + 1 single custom 1 byte key = 113 key can be pressed at the same time.
