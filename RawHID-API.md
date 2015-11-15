@@ -12,7 +12,7 @@ Needs further testing. Should work under windows as well, but not tested.
 
 As stated in the links above you need to add a udev rule or need root access (sudo) to open the hid device. A full, more detailed udev.rules file can be found inside the /extras folder of the library. For a quick version use this command:
 ```bash
-echo "SUBSYSTEMS=="usb", ATTRS{idVendor}=="2341", MODE:="0666"" | sudo tee /etc/udev/rules.d/ArduinoRawHID.rules
+echo 'SUBSYSTEMS=="usb", ATTRS{idVendor}=="2341", MODE:="0666"' | sudo tee /etc/udev/rules.d/ArduinoRawHID.rules
 sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 
