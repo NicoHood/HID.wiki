@@ -1,8 +1,8 @@
 #### 1. Grab the latest Arduino release
-HID-Project only works with the new [Arduino IDE 1.6.6 or newer](https://www.arduino.cc/en/Main/Software).
+HID-Project only works with the new [Arduino IDE 1.6.7 or newer](https://www.arduino.cc/en/Main/Software).
 
 #### 2. Install the library
-Version 2.4 is now a library again, not a hardware definition folder!
+Version 2.4.x is now a library again, not a hardware definition folder!
 
 Official instructions on how to install a library can be [found here](http://arduino.cc/en/pmwiki.php?n=Guide/Libraries). You can also use the library manager (soon) to install this library. You can also manually put the extracted .zip file into your sketchbook/libraries folder. Download the zip, extract it and remove the "-master" of the folder.
 
