@@ -1,6 +1,7 @@
 Working examples can be found in the example folder. Feature and out reports are both supported.
 
 Useful links:
+* https://github.com/NicoHood/HID/tree/master/examples/RawHID
 * https://www.pjrc.com/teensy/rawhid.html
 * https://www.pjrc.com/teensy/hid_listen.html
 * http://www.signal11.us/oss/hidapi/
