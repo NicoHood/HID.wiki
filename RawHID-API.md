@@ -24,3 +24,31 @@ Usage pages (seems to be useless for programs):
   RAWHID_USAGE_PAGE 0xFFC0 // recommended: 0xFF00 to 0xFFFF
   RAWHID_USAGE    0x0C00 // recommended: 0x0100 to 0xFFFF
 ```
+
+## Teensy rawhid
+Here is a quick'n dirty tutorial how to fix the teensy rawhid source for 16u2:
+
+in the teensi usb_rawhid.h i added this line for the atmega16u2
+```c
+#define HW_CONFIG()
+#define PLL_CONFIG() (PLLCSR = 0x06)
+#define USB_CONFIG() (USBCON = (1<<USBE))
+#define USB_FREEZE() (USBCON = ((1<<USBE)|(1<<FRZCLK)))
+```
+
+in the usb_rawhid.c i changes these linkes 
+```c
+#define RAWHID_TX_SIZE16// transmit packet size
+#define RAWHID_TX_INTERVAL2// max # of ms between transmit packets
+#define RAWHID_RX_SIZE16// receive packet size
+#define RAWHID_RX_INTERVAL8// max # of ms between receive packets
+```
+
+the tx and rx size was 64before, i changed it to 16
+and also this 
+```c
+#if defined(__AVR_ATmega16U2__)
+#define RAWHID_TX_BUFFEREP_SINGLE_BUFFER
+#define RAWHID_RX_BUFFEREP_SINGLE_BUFFER
+#else
+```
