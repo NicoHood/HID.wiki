@@ -26,7 +26,10 @@ Usage pages (seems to be useless for programs):
 ```
 
 ## Teensy rawhid
-Here is a quick'n dirty tutorial how to fix the teensy rawhid source for 16u2:
+Here is a quick'n dirty tutorial how to fix the teensy rawhid source for 16u2. All changes are applied in the project below:
+https://github.com/stahir/tjtag3-0-1_arduiglerHID
+
+The changes stahir made (summarized from him):
 
 in the teensi usb_rawhid.h i added this line for the atmega16u2
 ```c
