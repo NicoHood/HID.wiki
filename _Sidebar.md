@@ -5,7 +5,6 @@
     * [Improved Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#improved-keyboard)
     * [Boot Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#boot-keyboard)
     * [NKRO Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#nkro-keyboard)
-    * [Teensy Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#teensy-keyboard)
  * [Mouse](https://github.com/NicoHood/HID/wiki/Mouse-API)
     * [Improved Mouse](https://github.com/NicoHood/HID/wiki/Mouse-API#improved-mouse)
     * [Absolute Mouse](https://github.com/NicoHood/HID/wiki/Mouse-API#absolute-mouse)
