@@ -7,4 +7,6 @@ If you need an older documentation for an older version, please visit the [relea
 
 Click the links on the sidebar to navigate.
 
+<a href="https://www.buymeacoffee.com/Mnwg9NrCK" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a>
+
 ![Header Picture](wiki/pictures/header.jpg)
