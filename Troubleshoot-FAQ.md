@@ -26,13 +26,13 @@ The current gamepad setting was tested under windows and ubuntu and seems to wor
 
 **If you have any other problem, open an issue on github or contact me on my blog.**
 
-####Change the PID/VID
+#### Change the PID/VID
 Simply edit those two lines for your board (might not be Leonardo, so edit the correct file)
 to your desired VID/PID. **Restart the IDE.**
 
 * https://github.com/arduino/Arduino/blob/master/hardware/arduino/avr/boards.txt#L290-L291
 
-####Custom Firmwares
+#### Custom Firmwares
 Some devices like Android phones don't recognize the Arduino IDEs USB-Core correct. Thats because it acts as Virtual Serial Comport (CDC) and HID device at the same time. For those of you who want to use the 16u2 as Keyboard only without this CDC device you have to use custom firmwares to do so.
 
 These firmwares respond to a special serial protocol sent and controlled by the main MCU (328/2560). The protocol is the same as the [HID Bridge](https://github.com/NicoHood/HID/wiki/HID-Bridge-%28HL2%29) and is controlled the same way. They are coded with Lufa and not the Arduino IDE. This USB API allows more flexibility and more stable USB devices. You have to flash the firmwares with avrdude if HL2 is installed on your 16u2. If you still have the DFU bootloader on your 16u2 you may use Flip for Windows as well.
