@@ -1,6 +1,6 @@
 ### Links/Credits
 * [LUFA from Dean Camera](http://www.fourwalledcubicle.com/LUFA.php)
-* [Darran's HID Projects] (https://github.com/harlequin-tech/arduino-usb)
+* [Darran's HID Projects](https://github.com/harlequin-tech/arduino-usb)
 * [Connor's Joystick for the Leonardo](http://www.imaginaryindustries.com/blog/?p=80)
 * [Stefan Jones Multimedia Keys Example](http://stefanjones.ca/blog/arduino-leonardo-remote-multimedia-keys/)
 * [Athanasios Douitsis Multimedia Keys Example](https://github.com/aduitsis/ardumultimedia)
