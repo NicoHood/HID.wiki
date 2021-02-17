@@ -27,6 +27,7 @@ Feel free to [contact me](http://www.nicohood.de) so I can add your project here
 * [Famicom+Genesis to PC Adapter](https://www.youtube.com/watch?v=Jz2oikvr8do)
 * [Plex Home Theatre IR remote](https://github.com/ep1cman/Plex-IR)
 * [The Knob](https://github.com/brainhublab/TheKnob)
+* [Macro Keyboard](https://there.oughta.be/a/macro-keyboard)
 
 ### Press
 * [Hackaday](http://hackaday.com/2014/11/30/using-the-second-microcontroller-on-an-arduino/)
