@@ -45,6 +45,11 @@ All other languages than US are NOT supported. Other layouts are not possible be
 
 **Supported Layouts:**
 * US_ENGLISH
+* LAYOUT_GERMAN
+* LAYOUT_FRENCH
+* LAYOUT_ITALIAN
+* LAYOUT_SPANISH
+* [A lot more](https://github.com/NicoHood/HID/blob/master/src/KeyboardLayouts/ImprovedKeylayouts.h#L659)
 
 ### Boot Keyboard
 Inherits all features from the improved keyboard. This uses a **single report**. You do not essentially need to use this only for BIOS compatibility, this is just and addition to the keyboard. The main differences are:
