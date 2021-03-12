@@ -2,6 +2,7 @@
 * [Installation](https://github.com/NicoHood/HID/wiki/Installation)
 * [API Documentation](https://github.com/NicoHood/HID/wiki/API-Documentation)
  * [Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API)
+    * [Keyboard Layouts](https://github.com/NicoHood/HID/wiki/Keyboard-Layouts)
     * [Improved Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#improved-keyboard)
     * [Boot Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#boot-keyboard)
     * [NKRO Keyboard](https://github.com/NicoHood/HID/wiki/Keyboard-API#nkro-keyboard)
