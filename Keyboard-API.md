@@ -23,6 +23,9 @@ On the other hand, sometimes you want to press a particular key, regardless of w
 
 Note that European keyboards have one more key, "cut out" from the left <kbd>Shift</kbd> key, that corresponds to `KEY_NON_US`. They also have a big <kbd>Enter</kbd> key, spanning two rows. The <kbd>\\</kbd> key has thus been moved to the lower row, next to `KEY_QUOTE`, but it still corresponds to `KEY_BACKSLASH`, even though it might respond to `KEY_NON_US_NUM` on some keyboards.
 
+![US Keyboard Layout](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Qwerty.svg/1920px-Qwerty.svg.png)
+[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+
 ### Improved Keyboard
 
 http://arduino.cc/en/Reference/MouseKeyboard
