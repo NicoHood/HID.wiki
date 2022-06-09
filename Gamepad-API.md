@@ -14,8 +14,8 @@ All objects have the same API, which is straightforward:
 - `void write(void)`: Send the actual report to the host. This function must be called to make any change effective.
 
 ## Digital Buttons
-- `void press(uint8_t b)`: Press the `b`<sup>th</sup> button [0 .. 31]
-- `void release(uint8_t b)`: Release the `b`<sup>th</sup> button [0 .. 31]
+- `void press(uint8_t b)`: Press the `b`<sup>th</sup> button [1 .. 32]
+- `void release(uint8_t b)`: Release the `b`<sup>th</sup> button [1 .. 32]
 - `void releaseAll(void)`: Release all buttons
 - `void buttons(uint32_t b)`: Set the state of all buttons at once
 
