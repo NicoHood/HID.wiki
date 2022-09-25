@@ -4,7 +4,7 @@ HID-Project only works with the new [Arduino IDE 1.6.7 or newer](https://www.ard
 #### 2. Install the library
 Version 2.4.x is now a library again, not a hardware definition folder!
 
-Official instructions on how to install a library can be [found here](http://arduino.cc/en/pmwiki.php?n=Guide/Libraries). You can also use the library manager (soon) to install this library. You can also manually put the extracted .zip file into your sketchbook/libraries folder. Download the zip, extract it and remove the "-master" of the folder.
+Official instructions on how to install a library can be [found here](https://docs.arduino.cc/software/ide-v2/tutorials/ide-v2-installing-a-library). You can also use the library manager (soon) to install this library. You can also manually put the extracted .zip file into your sketchbook/libraries folder. Download the zip, extract it and remove the "-master" of the folder.
 
 #### 3. Install HoodLoader2 (Arduino Uno/Mega only)
 For Arduino Micro/Leonardo ignore this step.
